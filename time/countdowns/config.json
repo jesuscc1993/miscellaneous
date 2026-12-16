@@ -19,7 +19,7 @@
       {
         "name": "Weekly games giveaway",
         "countdown": "brightness",
-        "cron": "0 15 * * 4",
+        "cron": "0 16 * * 4",
         "reminder": true,
         "links": [{ "href": "https://store.epicgames.com/free-games" }]
       }
