@@ -32,7 +32,7 @@
       {
         "name": "Weekly games giveaway",
         "countdown": "brightness",
-        "cron": "0 17 * * 4",
+        "cron": "0 18 * * 4",
         "reminder": true,
         "links": [{ "href": "https://luna.amazon.es/claims/home" }]
       }
